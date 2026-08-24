@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Menu</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      /* Red background as before */
+      background: linear-gradient(135deg, #d31027 0%, #ea384d 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    /* Solid White Card Container */
+    .menu-card {
+      /* Modification: Background is now solid white */
+      background: #ffffff;
+      /* Modification: Removed glassmorphism blur and border-opacity to be a clean white card */
+      border: 1px solid rgba(0, 0, 0, 0.1); /* Subtle border for definition on white */
+      border-radius: 16px;
+      padding: 40px;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    }
+
+    /* Logo Styling */
+    .company-logo {
+      max-width: 150px;
+      height: auto;
+      margin-bottom: 30px;
+      object-fit: contain; 
+    }
+
+    /* Menu Links Container */
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    /* Individual Link Buttons (Red with White Text) */
+    .menu-link {
+      display: block;
+      padding: 15px 20px;
+      /* Modification: Background is now red to match the page background */
+      background: #d31027;
+      /* Modification: Text is now white for contrast against the red button */
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Hover Effects for Links */
+    .menu-link:hover {
+      /* Slightly lighter red on hover */
+      background: #ea384d; 
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="menu-card">
+    <!-- Keep the direct link to your transparent logo -->
+    <img src="https://res.cloudinary.com/duzht7brr/image/upload/Screenshot_2026-08-24_121238-removebg-preview_bdmvya.png" alt="Company Logo" class="company-logo">
+
+    <div class="menu-links">
+      <!-- These links will now be red buttons with white text -->
+      <a href="https://youtu.be/5gFw1GhIa9E?si=OxeTNHyMYAUM1cO1" target="_blank" class="menu-link">Watch our latest project</a>
+      <a href="https://www.aceswitchboards.com.au" target="_blank" class="menu-link">Visit Our Website</a>
+    </div>
+  </div>
+
+</body>
+</html>
